@@ -1,0 +1,268 @@
+{
+  "title": "Donor-level versus cell-level differential expression in IFN-beta-stimulated human PBMCs",
+  "dataset": {
+    "accession": "GSE96583",
+    "subset": "batch 2 (GSM2560248 ctrl, GSM2560249 IFN-beta stim)",
+    "publication": "Kang HM et al. (2018) Multiplexed droplet single-cell RNA-sequencing using natural genetic variation. Nat Biotechnol 36:89-94",
+    "publication_doi": "10.1038/nbt.4042",
+    "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583",
+    "n_donors": 8,
+    "donors": [
+      "101",
+      "1015",
+      "1016",
+      "1039",
+      "107",
+      "1244",
+      "1256",
+      "1488"
+    ],
+    "files": {
+      "GSM2560248_2.1.mtx.gz": {
+        "sha256": "32add28a0b3397d9ef3f220b7a6a55e98e60fe7b66fe48d0986d634df8ca0013",
+        "bytes": 28545918,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_2.1.mtx.gz"
+      },
+      "GSM2560248_barcodes.tsv.gz": {
+        "sha256": "d58d8d55cbe4a12757207784b3bc9227bf200c9100ca15131176e9f8159c955e",
+        "bytes": 52904,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_barcodes.tsv.gz"
+      },
+      "GSM2560249_2.2.mtx.gz": {
+        "sha256": "8aecc98a7ac4957bbc2570f87ebe8ce97332a5bcdbf557d40bd5aabfd287bdc5",
+        "bytes": 29050932,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_2.2.mtx.gz"
+      },
+      "GSM2560249_barcodes.tsv.gz": {
+        "sha256": "9bb38e080dfae81036fbcd9902c6c6254a4466aa85f70705479be3b2d6679d55",
+        "bytes": 52366,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_barcodes.tsv.gz"
+      },
+      "GSE96583_batch2.genes.tsv.gz": {
+        "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca",
+        "bytes": 277054,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz"
+      },
+      "GSE96583_batch2.total.tsne.df.tsv.gz": {
+        "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09",
+        "bytes": 756342,
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz"
+      }
+    },
+    "total_download_bytes": 58735516
+  },
+  "qc": {
+    "cells_in_annotation": 29065,
+    "after_singlet_filter": 24679,
+    "after_min_genes_filter": 24562,
+    "after_pct_mt_filter": 24562,
+    "mitochondrial_genes_in_matrix": 13,
+    "median_umis_per_cell": 1244.0,
+    "median_genes_per_cell": 520.0
+  },
+  "parameters": {
+    "fdr": 0.05,
+    "min_genes_per_cell": 200,
+    "max_pct_mt": 10.0,
+    "min_detect_frac": 0.05,
+    "min_cells_per_sample": 10,
+    "cell_level_test": "two-sided Mann-Whitney U on log1p(CP10k), cells as replicates",
+    "donor_level_test": "paired t-test on pseudobulk log2 CPM (prior count 0.5), donors as replicates",
+    "null_donor_level_test": "Student t-test on pseudobulk log2 CPM, 4 vs 4 donors",
+    "multiple_testing": "Benjamini-Hochberg"
+  },
+  "real_contrast_per_cell_type": [
+    {
+      "cell_type": "CD4 T cells",
+      "n_cells": 10373,
+      "n_genes_tested": 2306,
+      "n_sig_cell_level": 1244,
+      "n_sig_donor_level": 896,
+      "n_sig_both": 828,
+      "n_cell_level_only": 416,
+      "n_donor_level_only": 68,
+      "pct_cell_level_calls_not_supported_by_donors": 33.4,
+      "median_abs_log2fc_cell_only": 0.2231910676042967,
+      "median_abs_log2fc_both": 0.5294496497838497
+    },
+    {
+      "cell_type": "CD14+ Monocytes",
+      "n_cells": 5355,
+      "n_genes_tested": 2783,
+      "n_sig_cell_level": 2320,
+      "n_sig_donor_level": 2181,
+      "n_sig_both": 2089,
+      "n_cell_level_only": 231,
+      "n_donor_level_only": 92,
+      "pct_cell_level_calls_not_supported_by_donors": 10.0,
+      "median_abs_log2fc_cell_only": 0.26562741561256364,
+      "median_abs_log2fc_both": 0.9882533539273831
+    },
+    {
+      "cell_type": "B cells",
+      "n_cells": 2571,
+      "n_genes_tested": 2549,
+      "n_sig_cell_level": 995,
+      "n_sig_donor_level": 568,
+      "n_sig_both": 544,
+      "n_cell_level_only": 451,
+      "n_donor_level_only": 24,
+      "pct_cell_level_calls_not_supported_by_donors": 45.3,
+      "median_abs_log2fc_cell_only": 0.5050907650921062,
+      "median_abs_log2fc_both": 0.9829125604120348
+    },
+    {
+      "cell_type": "CD8 T cells",
+      "n_cells": 2040,
+      "n_genes_tested": 2130,
+      "n_sig_cell_level": 535,
+      "n_sig_donor_level": 235,
+      "n_sig_both": 219,
+      "n_cell_level_only": 316,
+      "n_donor_level_only": 16,
+      "pct_cell_level_calls_not_supported_by_donors": 59.1,
+      "median_abs_log2fc_cell_only": 0.4992577739987088,
+      "median_abs_log2fc_both": 1.0768855993615682
+    },
+    {
+      "cell_type": "NK cells",
+      "n_cells": 1991,
+      "n_genes_tested": 2198,
+      "n_sig_cell_level": 761,
+      "n_sig_donor_level": 497,
+      "n_sig_both": 446,
+      "n_cell_level_only": 315,
+      "n_donor_level_only": 51,
+      "pct_cell_level_calls_not_supported_by_donors": 41.4,
+      "median_abs_log2fc_cell_only": 0.5620047066971773,
+      "median_abs_log2fc_both": 0.9190777196120689
+    },
+    {
+      "cell_type": "FCGR3A+ Monocytes",
+      "n_cells": 1592,
+      "n_genes_tested": 3177,
+      "n_sig_cell_level": 1872,
+      "n_sig_donor_level": 1372,
+      "n_sig_both": 1311,
+      "n_cell_level_only": 561,
+      "n_donor_level_only": 61,
+      "pct_cell_level_calls_not_supported_by_donors": 30.0,
+      "median_abs_log2fc_cell_only": 0.5890025862078789,
+      "median_abs_log2fc_both": 1.034315967685294
+    }
+  ],
+  "focus_cell_type": "CD14+ Monocytes",
+  "focus_real_contrast": {
+    "cell_type": "CD14+ Monocytes",
+    "n_cells": 5355,
+    "n_genes_tested": 2783,
+    "n_sig_cell_level": 2320,
+    "n_sig_donor_level": 2181,
+    "n_sig_both": 2089,
+    "n_cell_level_only": 231,
+    "n_donor_level_only": 92,
+    "pct_cell_level_calls_not_supported_by_donors": 10.0,
+    "median_abs_log2fc_cell_only": 0.26562741561256364,
+    "median_abs_log2fc_both": 0.9882533539273831
+  },
+  "positive_control_isg": {
+    "isg_genes_listed": 24,
+    "isg_genes_tested": 24,
+    "isg_sig_up_donor_level": 24,
+    "isg_sig_up_cell_level": 24,
+    "isg_median_log2fc_donor": 5.2064740509936405,
+    "isg_all_8_donors_up": 24
+  },
+  "negative_control_null_splits": {
+    "CD14+ Monocytes": {
+      "n_splits": 35,
+      "n_genes_tested": 2821,
+      "median_false_pos_cell_level": 305.0,
+      "max_false_pos_cell_level": 711,
+      "splits_with_any_false_pos_cell_level": 35,
+      "median_false_pos_donor_level": 0.0,
+      "max_false_pos_donor_level": 1,
+      "splits_with_any_false_pos_donor_level": 1,
+      "median_lambda_gc_cell_level": 2.47,
+      "median_lambda_gc_donor_level": 1.03,
+      "median_frac_p_lt_0.05_cell_level": 0.222,
+      "median_frac_p_lt_0.05_donor_level": 0.043
+    },
+    "CD4 T cells": {
+      "n_splits": 35,
+      "n_genes_tested": 2265,
+      "median_false_pos_cell_level": 257.0,
+      "max_false_pos_cell_level": 633,
+      "splits_with_any_false_pos_cell_level": 35,
+      "median_false_pos_donor_level": 0.0,
+      "max_false_pos_donor_level": 0,
+      "splits_with_any_false_pos_donor_level": 0,
+      "median_lambda_gc_cell_level": 2.31,
+      "median_lambda_gc_donor_level": 1.0,
+      "median_frac_p_lt_0.05_cell_level": 0.226,
+      "median_frac_p_lt_0.05_donor_level": 0.038
+    }
+  },
+  "leave_one_donor_out": {
+    "cell_type": "CD14+ Monocytes",
+    "min_retained_fraction": 0.945,
+    "median_retained_fraction": 0.954,
+    "min_spearman_log2fc_vs_full": 0.9962,
+    "per_donor": [
+      {
+        "dropped_donor": "101",
+        "n_sig_fdr05": 2105,
+        "retained_fraction_of_full_set": 0.9546079779917469,
+        "spearman_log2fc_vs_full": 0.9977942612562274
+      },
+      {
+        "dropped_donor": "1015",
+        "n_sig_fdr05": 2088,
+        "retained_fraction_of_full_set": 0.951856946354883,
+        "spearman_log2fc_vs_full": 0.9986960141127695
+      },
+      {
+        "dropped_donor": "1016",
+        "n_sig_fdr05": 2130,
+        "retained_fraction_of_full_set": 0.959651535992664,
+        "spearman_log2fc_vs_full": 0.9979489064413734
+      },
+      {
+        "dropped_donor": "1039",
+        "n_sig_fdr05": 2151,
+        "retained_fraction_of_full_set": 0.9578175149014214,
+        "spearman_log2fc_vs_full": 0.9962305403138514
+      },
+      {
+        "dropped_donor": "107",
+        "n_sig_fdr05": 2130,
+        "retained_fraction_of_full_set": 0.9569005043558001,
+        "spearman_log2fc_vs_full": 0.9967348368507551
+      },
+      {
+        "dropped_donor": "1244",
+        "n_sig_fdr05": 2081,
+        "retained_fraction_of_full_set": 0.9454378725355341,
+        "spearman_log2fc_vs_full": 0.9977490751285302
+      },
+      {
+        "dropped_donor": "1256",
+        "n_sig_fdr05": 2092,
+        "retained_fraction_of_full_set": 0.9541494727189362,
+        "spearman_log2fc_vs_full": 0.9983965872610867
+      },
+      {
+        "dropped_donor": "1488",
+        "n_sig_fdr05": 2099,
+        "retained_fraction_of_full_set": 0.9541494727189362,
+        "spearman_log2fc_vs_full": 0.9976864306229998
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3"
+  }
+}

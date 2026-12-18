@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this reanalysis, please cite it using the metadata below, and cite the original dataset (Kang et al. 2018, doi:10.1038/nbt.4042)."
+type: software
+title: "Cells are not replicates: donor-level versus cell-level differential expression in IFN-beta-stimulated human PBMCs (GSE96583 reanalysis)"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Beharry
+    given-names: Logan
+    affiliation: Artemis BioLabs
+  - family-names: Germano
+    given-names: Bella
+    affiliation: Artemis BioLabs
+repository-code: "https://github.com/logan196/artemis-pbmc-pseudoreplication-reanalysis"
+url: "https://artemislabs.bio/services/"
+abstract: >-
+  Reproducible reanalysis of NCBI GEO GSE96583 (Kang et al. 2018; 8 donors,
+  PBMCs unstimulated and IFN-beta stimulated) comparing naive cell-level
+  Wilcoxon testing with donor-level paired pseudobulk testing, with
+  SHA-256-verified downloads, explicit QC, Benjamini-Hochberg FDR, a canonical
+  interferon-stimulated-gene positive control, a 35-split null negative
+  control and leave-one-donor-out sensitivity analysis.
+keywords:
+  - bioinformatics
+  - computational biology
+  - single-cell RNA-seq
+  - pseudobulk
+  - pseudoreplication
+  - differential expression
+  - interferon
+  - PBMC
+  - reproducible research
+  - GSE96583
+references:
+  - type: article
+    title: "Multiplexed droplet single-cell RNA-sequencing using natural genetic variation"
+    authors:
+      - family-names: Kang
+        given-names: Hyun Min
+      - name: "et al."
+    journal: "Nature Biotechnology"
+    volume: 36
+    start: 89
+    end: 94
+    year: 2018
+    doi: 10.1038/nbt.4042

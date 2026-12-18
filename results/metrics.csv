@@ -1,0 +1,102 @@
+section,metric,value
+dataset,n_donors,8.0
+qc,cells_in_annotation,29065.0
+qc,after_singlet_filter,24679.0
+qc,after_min_genes_filter,24562.0
+qc,after_pct_mt_filter,24562.0
+qc,mitochondrial_genes_in_matrix,13.0
+qc,median_umis_per_cell,1244.0
+qc,median_genes_per_cell,520.0
+real_contrast:CD4 T cells,n_cells,10373.0
+real_contrast:CD4 T cells,n_genes_tested,2306.0
+real_contrast:CD4 T cells,n_sig_cell_level,1244.0
+real_contrast:CD4 T cells,n_sig_donor_level,896.0
+real_contrast:CD4 T cells,n_sig_both,828.0
+real_contrast:CD4 T cells,n_cell_level_only,416.0
+real_contrast:CD4 T cells,n_donor_level_only,68.0
+real_contrast:CD4 T cells,pct_cell_level_calls_not_supported_by_donors,33.4
+real_contrast:CD4 T cells,median_abs_log2fc_cell_only,0.2231910676042967
+real_contrast:CD4 T cells,median_abs_log2fc_both,0.5294496497838497
+real_contrast:CD14+ Monocytes,n_cells,5355.0
+real_contrast:CD14+ Monocytes,n_genes_tested,2783.0
+real_contrast:CD14+ Monocytes,n_sig_cell_level,2320.0
+real_contrast:CD14+ Monocytes,n_sig_donor_level,2181.0
+real_contrast:CD14+ Monocytes,n_sig_both,2089.0
+real_contrast:CD14+ Monocytes,n_cell_level_only,231.0
+real_contrast:CD14+ Monocytes,n_donor_level_only,92.0
+real_contrast:CD14+ Monocytes,pct_cell_level_calls_not_supported_by_donors,10.0
+real_contrast:CD14+ Monocytes,median_abs_log2fc_cell_only,0.26562741561256364
+real_contrast:CD14+ Monocytes,median_abs_log2fc_both,0.9882533539273831
+real_contrast:B cells,n_cells,2571.0
+real_contrast:B cells,n_genes_tested,2549.0
+real_contrast:B cells,n_sig_cell_level,995.0
+real_contrast:B cells,n_sig_donor_level,568.0
+real_contrast:B cells,n_sig_both,544.0
+real_contrast:B cells,n_cell_level_only,451.0
+real_contrast:B cells,n_donor_level_only,24.0
+real_contrast:B cells,pct_cell_level_calls_not_supported_by_donors,45.3
+real_contrast:B cells,median_abs_log2fc_cell_only,0.5050907650921062
+real_contrast:B cells,median_abs_log2fc_both,0.9829125604120348
+real_contrast:CD8 T cells,n_cells,2040.0
+real_contrast:CD8 T cells,n_genes_tested,2130.0
+real_contrast:CD8 T cells,n_sig_cell_level,535.0
+real_contrast:CD8 T cells,n_sig_donor_level,235.0
+real_contrast:CD8 T cells,n_sig_both,219.0
+real_contrast:CD8 T cells,n_cell_level_only,316.0
+real_contrast:CD8 T cells,n_donor_level_only,16.0
+real_contrast:CD8 T cells,pct_cell_level_calls_not_supported_by_donors,59.1
+real_contrast:CD8 T cells,median_abs_log2fc_cell_only,0.4992577739987088
+real_contrast:CD8 T cells,median_abs_log2fc_both,1.0768855993615682
+real_contrast:NK cells,n_cells,1991.0
+real_contrast:NK cells,n_genes_tested,2198.0
+real_contrast:NK cells,n_sig_cell_level,761.0
+real_contrast:NK cells,n_sig_donor_level,497.0
+real_contrast:NK cells,n_sig_both,446.0
+real_contrast:NK cells,n_cell_level_only,315.0
+real_contrast:NK cells,n_donor_level_only,51.0
+real_contrast:NK cells,pct_cell_level_calls_not_supported_by_donors,41.4
+real_contrast:NK cells,median_abs_log2fc_cell_only,0.5620047066971773
+real_contrast:NK cells,median_abs_log2fc_both,0.9190777196120689
+real_contrast:FCGR3A+ Monocytes,n_cells,1592.0
+real_contrast:FCGR3A+ Monocytes,n_genes_tested,3177.0
+real_contrast:FCGR3A+ Monocytes,n_sig_cell_level,1872.0
+real_contrast:FCGR3A+ Monocytes,n_sig_donor_level,1372.0
+real_contrast:FCGR3A+ Monocytes,n_sig_both,1311.0
+real_contrast:FCGR3A+ Monocytes,n_cell_level_only,561.0
+real_contrast:FCGR3A+ Monocytes,n_donor_level_only,61.0
+real_contrast:FCGR3A+ Monocytes,pct_cell_level_calls_not_supported_by_donors,30.0
+real_contrast:FCGR3A+ Monocytes,median_abs_log2fc_cell_only,0.5890025862078789
+real_contrast:FCGR3A+ Monocytes,median_abs_log2fc_both,1.034315967685294
+positive_control_isg:CD14+ Monocytes,isg_genes_listed,24.0
+positive_control_isg:CD14+ Monocytes,isg_genes_tested,24.0
+positive_control_isg:CD14+ Monocytes,isg_sig_up_donor_level,24.0
+positive_control_isg:CD14+ Monocytes,isg_sig_up_cell_level,24.0
+positive_control_isg:CD14+ Monocytes,isg_median_log2fc_donor,5.2064740509936405
+positive_control_isg:CD14+ Monocytes,isg_all_8_donors_up,24.0
+negative_control:CD14+ Monocytes,n_splits,35.0
+negative_control:CD14+ Monocytes,n_genes_tested,2821.0
+negative_control:CD14+ Monocytes,median_false_pos_cell_level,305.0
+negative_control:CD14+ Monocytes,max_false_pos_cell_level,711.0
+negative_control:CD14+ Monocytes,splits_with_any_false_pos_cell_level,35.0
+negative_control:CD14+ Monocytes,median_false_pos_donor_level,0.0
+negative_control:CD14+ Monocytes,max_false_pos_donor_level,1.0
+negative_control:CD14+ Monocytes,splits_with_any_false_pos_donor_level,1.0
+negative_control:CD14+ Monocytes,median_lambda_gc_cell_level,2.47
+negative_control:CD14+ Monocytes,median_lambda_gc_donor_level,1.03
+negative_control:CD14+ Monocytes,median_frac_p_lt_0.05_cell_level,0.222
+negative_control:CD14+ Monocytes,median_frac_p_lt_0.05_donor_level,0.043
+negative_control:CD4 T cells,n_splits,35.0
+negative_control:CD4 T cells,n_genes_tested,2265.0
+negative_control:CD4 T cells,median_false_pos_cell_level,257.0
+negative_control:CD4 T cells,max_false_pos_cell_level,633.0
+negative_control:CD4 T cells,splits_with_any_false_pos_cell_level,35.0
+negative_control:CD4 T cells,median_false_pos_donor_level,0.0
+negative_control:CD4 T cells,max_false_pos_donor_level,0.0
+negative_control:CD4 T cells,splits_with_any_false_pos_donor_level,0.0
+negative_control:CD4 T cells,median_lambda_gc_cell_level,2.31
+negative_control:CD4 T cells,median_lambda_gc_donor_level,1.0
+negative_control:CD4 T cells,median_frac_p_lt_0.05_cell_level,0.226
+negative_control:CD4 T cells,median_frac_p_lt_0.05_donor_level,0.038
+leave_one_donor_out:CD14+ Monocytes,min_retained_fraction,0.945
+leave_one_donor_out:CD14+ Monocytes,median_retained_fraction,0.954
+leave_one_donor_out:CD14+ Monocytes,min_spearman_log2fc_vs_full,0.9962
